@@ -132,3 +132,17 @@ result = Simulation(cfg).run(verbose=True)
 ## Requirements
 
 Python 3.10+ (uses `int | None` union syntax). No third-party dependencies.
+
+## Instructions Given to Claude
+
+### Project Details
+> I want to create creat an elevator simulator that will allow me simulate different types of elevator control systems’ ability to manage flows of traffic over the course of a day
+
+### Project Instructions
+> Implement the simulator as a python package. 
+>
+> Provide a means to change the number of floors in the building and the number of individual elevators in the elevator bank
+> 
+> update the code so that either a direction-based or destination dispatch system can be used, based on configuration
+> 
+> write a README that describes the use of the simulatr [sic]
